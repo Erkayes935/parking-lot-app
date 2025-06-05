@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkingLotApp", "ParkingLotApp\ParkingLotApp.csproj", "{CBEFFBF6-EA5C-792E-9869-34FADAF30599}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CBEFFBF6-EA5C-792E-9869-34FADAF30599}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CBEFFBF6-EA5C-792E-9869-34FADAF30599}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CBEFFBF6-EA5C-792E-9869-34FADAF30599}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CBEFFBF6-EA5C-792E-9869-34FADAF30599}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2E6806CE-4430-46AE-9CD0-D1CBD77D5C84}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,14 @@
+E:\golanglagi\ntt_indonesia_technology\ParkingLotApp\bin\Debug\net9.0\ParkingLotApp.exe
+E:\golanglagi\ntt_indonesia_technology\ParkingLotApp\bin\Debug\net9.0\ParkingLotApp.deps.json
+E:\golanglagi\ntt_indonesia_technology\ParkingLotApp\bin\Debug\net9.0\ParkingLotApp.runtimeconfig.json
+E:\golanglagi\ntt_indonesia_technology\ParkingLotApp\bin\Debug\net9.0\ParkingLotApp.dll
+E:\golanglagi\ntt_indonesia_technology\ParkingLotApp\bin\Debug\net9.0\ParkingLotApp.pdb
+E:\golanglagi\ntt_indonesia_technology\ParkingLotApp\obj\Debug\net9.0\ParkingLotApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\golanglagi\ntt_indonesia_technology\ParkingLotApp\obj\Debug\net9.0\ParkingLotApp.AssemblyInfoInputs.cache
+E:\golanglagi\ntt_indonesia_technology\ParkingLotApp\obj\Debug\net9.0\ParkingLotApp.AssemblyInfo.cs
+E:\golanglagi\ntt_indonesia_technology\ParkingLotApp\obj\Debug\net9.0\ParkingLotApp.csproj.CoreCompileInputs.cache
+E:\golanglagi\ntt_indonesia_technology\ParkingLotApp\obj\Debug\net9.0\ParkingLotApp.dll
+E:\golanglagi\ntt_indonesia_technology\ParkingLotApp\obj\Debug\net9.0\refint\ParkingLotApp.dll
+E:\golanglagi\ntt_indonesia_technology\ParkingLotApp\obj\Debug\net9.0\ParkingLotApp.pdb
+E:\golanglagi\ntt_indonesia_technology\ParkingLotApp\obj\Debug\net9.0\ParkingLotApp.genruntimeconfig.cache
+E:\golanglagi\ntt_indonesia_technology\ParkingLotApp\obj\Debug\net9.0\ref\ParkingLotApp.dll
