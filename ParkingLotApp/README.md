@@ -40,5 +40,3 @@ Slot No.   Type    Registration No Colour
 - Registration number format is assumed to be `[prefix]-[number]-[suffix]`, e.g., `B-1234-XYZ`.
 
 ---
-
-**This is the answer for the test at NTT Indonesia Technology for the .NET Developer role.**
